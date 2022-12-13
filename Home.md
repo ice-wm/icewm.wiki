@@ -1,10 +1,10 @@
-Welcome to the icewm wiki!
+### Welcome to the IceWM wiki!
 
-This repository is **only** used to publish IceWM releases.
+This repository is **only** for IceWM releases!
 
-To report issues, please visit https://github.com/bbidulock/icewm/issues.
+Report issues at https://github.com/bbidulock/icewm/issues.
 
-To submit a pull request, please visit https://github.com/bbidulock/icewm/pulls.
+Submit pull requests at https://github.com/bbidulock/icewm/pulls.
 
 ### How to improve a translation
 
