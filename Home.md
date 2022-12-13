@@ -1,6 +1,6 @@
 ### Welcome to the IceWM wiki!
 
-This repository is **only** for IceWM releases!
+This repository is **ONLY** for IceWM releases!
 
 Report issues at https://github.com/bbidulock/icewm/issues.
 
