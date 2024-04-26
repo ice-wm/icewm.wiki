@@ -2,8 +2,6 @@
 
 This repository is **ONLY** for IceWM releases!
 
-Report issues at https://github.com/bbidulock/icewm/issues.
-
 Submit pull requests at https://github.com/bbidulock/icewm/pulls.
 
 ### How to improve a translation
