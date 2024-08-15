@@ -4,6 +4,10 @@ This repository is **ONLY** for IceWM releases!
 
 Submit pull requests at https://github.com/bbidulock/icewm/pulls.
 
+### How to compile or install
+
+Please see the instructions on [the website](https://www.ice-wm.org).
+
 ### How to improve a translation
 
 First, register an account at https://l10n.opensuse.org/accounts/register/,  
