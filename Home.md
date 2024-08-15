@@ -6,7 +6,7 @@ Submit pull requests at https://github.com/bbidulock/icewm/pulls.
 
 ### How to compile or install
 
-Please see the instructions on [the website](https://www.ice-wm.org).
+Please see the instructions on [the website](https://ice-wm.org).
 
 ### How to improve a translation
 
