@@ -4,7 +4,6 @@ This repository is **ONLY** for IceWM releases!
 
 ### How to submit a pull request?
 
-Here pull requests are ignored.
 Your only option is at
 https://github.com/bbidulock/icewm/pulls.
 
