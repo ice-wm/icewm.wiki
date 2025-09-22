@@ -1,4 +1,4 @@
-### Welcome to the IceWM releases wiki!
+### Welcome to IceWM releases wiki!
 
 This repository is **ONLY** for IceWM releases!
 
@@ -15,7 +15,7 @@ Please see the instructions on [the website](https://ice-wm.org).
 
 Always first consult with [A.I.](https://chat.mistral.ai/chat).
 Then read the IceWM documentation.
-If it really is a bug report it [here](/ice-wm/icewm/issues).
+If it really is a bug, report it [here](/ice-wm/icewm/issues).
 
 ### How to improve a translation?
 
