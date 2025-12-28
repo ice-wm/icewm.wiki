@@ -1,10 +1,10 @@
 ### Welcome to IceWM releases wiki!
 
-This repository is **ONLY** for IceWM releases!
+This repository is **only** for IceWM releases! Not for development.
 
 ### How to submit a pull request?
 
-Your only option is at
+Your **only** option is at
 https://github.com/bbidulock/icewm/pulls.
 
 ### How to compile or install?
@@ -13,9 +13,9 @@ Please see the instructions on [the website](https://ice-wm.org).
 
 ### How to report an issue?
 
-Always first consult with [A.I.](https://chat.mistral.ai/chat).
-Then read the IceWM documentation.
-If it really is a bug, report it [here](/ice-wm/icewm/issues).
+First consult with [A.I.](https://chat.mistral.ai/chat).
+Then read the [IceWM documentation](https://ice-wm.org/man/).
+If it **really** is a bug, report it [here](/ice-wm/icewm/issues).
 
 ### How to improve a translation?
 
